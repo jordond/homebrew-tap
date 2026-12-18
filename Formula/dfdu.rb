@@ -1,25 +1,25 @@
 class Dfdu < Formula
   desc "Disk usage browser for the terminal"
   homepage "https://github.com/jordond/dfdu"
-  version "0.6.3"
+  version "0.6.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/jordond/dfdu/releases/download/v0.6.3/dfdu-aarch64-apple-darwin.tar.xz"
-      sha256 "721f5e74d64fcc9bec763ebb1a24715492f6f9f85ee1f5f7952245127c73ee72"
+      url "https://github.com/jordond/dfdu/releases/download/v0.6.4/dfdu-aarch64-apple-darwin.tar.xz"
+      sha256 "fef5a98dfc70aa291e3d1d4cd8b1e653792dd4445ef58ce5caca4cc501bf48a4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jordond/dfdu/releases/download/v0.6.3/dfdu-x86_64-apple-darwin.tar.xz"
-      sha256 "3f3daa88843549d0abde28dc6b23a9e48d6464a09b89fb626ba4f50df8b92b31"
+      url "https://github.com/jordond/dfdu/releases/download/v0.6.4/dfdu-x86_64-apple-darwin.tar.xz"
+      sha256 "751cea4b0fd8145d5cf936955a13dcdb30a93b5ac61843af6429fe43cc7bc275"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jordond/dfdu/releases/download/v0.6.3/dfdu-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "c717898709b22750a3296abc43f383360e22cda4eff61d6762874414bfea3091"
+      url "https://github.com/jordond/dfdu/releases/download/v0.6.4/dfdu-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "8e97b6f6cdf3910e91ffa227f1d6cc1c48e8c7668bbec6e2b3ad38d9fab7101c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jordond/dfdu/releases/download/v0.6.3/dfdu-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "5b9b083d3bb110e6ad522e32c275803f8ce077f948eb828a7c67481893e2756d"
+      url "https://github.com/jordond/dfdu/releases/download/v0.6.4/dfdu-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "bac11646aa8c576c3609d9d9ea30e8bf9c7f70a76f2ecaa31e617e836f4de766"
     end
   end
   license "MIT"
