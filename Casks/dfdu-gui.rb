@@ -3,9 +3,9 @@
 cask "dfdu-gui" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.6.3"
-  sha256 arm:   "5a41edd834d8a01fa50379f28c690f7636b947ddd1d9e8264008a5fe7956d5c8",
-         intel: "25042426b3211ec5feaebd7ba35c374ec2232a013bff4df3f1046ae3762000d6"
+  version "0.6.4"
+  sha256 arm:   "ee70ec7510028add00b285a8610e18c500770bb2bf400e4ccb65cbf2a2800692",
+         intel: "c04d8cdd674ebae4d9c10ea5374aede36b51a0e1027fb6d99a922e59790ff1bb"
 
   url "https://github.com/jordond/dfdu/releases/download/v#{version}/dfdu-gui-#{arch}-apple-darwin.dmg"
   name "dfdu"
